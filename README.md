@@ -4,8 +4,7 @@ Suggests movies by title or genre, using item-based collaborative filtering and 
 ## Files
 - train_movies.py: trains, evaluates and saves the model
 - recommend.py: prints recommendations
-- models/movie_model.pkl: sample model
-- data/: put movies.csv and ratings.csv here (needed only for retraining)
+- movie_model.pkl: sample model
 
 ## Setup (Python 3.12+)
     pip install -r requirements.txt kaggle
